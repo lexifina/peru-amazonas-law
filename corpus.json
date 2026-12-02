@@ -1,0 +1,21 @@
+{
+ "corpus": "pe/amazonas/acts",
+ "path": "peru/amazonas/acts",
+ "acts": 238,
+ "future_branch": "futuro",
+ "publisher": "Gobierno Regional de Amazonas",
+ "name": "Amazonas",
+ "code": "PE-AMA",
+ "language": "es",
+ "coverage": "238 acts, 238 dated versions from 2007-03-19 to 2026-10-16; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2007-03-19",
+ "record_to": "2026-10-31",
+ "checked_on": "2026-10-31",
+ "record_note": "Publisher: Gobierno Regional de Amazonas.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
